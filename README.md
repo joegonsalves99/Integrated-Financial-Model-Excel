@@ -31,4 +31,4 @@ This model was built as part of a financial modeling learning exercise based on 
 
 ## Tools Used
 - Microsoft Excel  
-- Financial modeling techniques  
+- Financial modeling techniques
